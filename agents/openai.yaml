@@ -1,0 +1,4 @@
+interface:
+  display_name: "Melee MWCC Registers"
+  short_description: "Diagnose MWCC register allocation for Melee"
+  default_prompt: "Use $melee-mwcc-register-skill to diagnose this Melee MWCC register-allocation mismatch and recommend source-level changes."
